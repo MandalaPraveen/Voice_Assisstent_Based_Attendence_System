@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding:0;
+  background-image: url('https://t3.ftcdn.net/jpg/04/91/09/72/360_F_491097264_CGuzXDvKPkKBTxUnX0Jg9k5rbinL3Xhv.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 100vh;
+  display: flex;
+}
+
+/* App container layout */
+.app-container {
+  display: flex;
+  height: 110vh;
+  width:150vh;
+}
+
+/* Sidebar fixed on the left */
+.sidebar {
+  width: 250px;
+  background: #333;
+  color: rgba(158, 78, 7, 0.907);
+  padding: 30px;
+  height: 100vh;
+}
+
+/* Main content area */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Centered content */
+.centered {
+  background: rgb(131, 219, 178);
+  padding: 50px;
+  border-radius: 100px;
+  box-shadow: 0px 0px 10px rgba(187, 21, 60, 0.2);
+  text-align: center;
+  width: 80%;
+}
+
+/* Sidebar buttons */
+.dashboard-button {
+  display: block;
+  padding: 10px;
+  margin: 10px 0;
+  background: #007bff;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.dashboard-button:hover {
+  background: #0056b3;
+}
+
+/* Section styling */
+.section {
+  padding: 40px;
+}
